@@ -6,13 +6,13 @@
     <description>Clone of Year Progress for 2026</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 04:06:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:10:10 +0000</lastBuildDate>
     <item>
-      <title>2026 is 93% complete.</title>
-      <link>https://yuskesuzki.github.io/ProgressBar202_clone/images/p93.html</link>
-      <description>2026 is 93% complete.</description>
-      <guid isPermaLink="false">2026-93</guid>
-      <pubDate>Mon, 07 Dec 2026 04:06:45 +0000</pubDate>
-    <content:encoded>2026 is 93% complete.&lt;br&gt;&lt;img src="https://yuskesuzki.github.io/ProgressBar202_clone/images/progress_93.png?v=93" /&gt;</content:encoded></item>
+      <title>2026 is 94% complete.</title>
+      <link>https://yuskesuzki.github.io/ProgressBar202_clone/images/p94.html</link>
+      <description>2026 is 94% complete.</description>
+      <guid isPermaLink="false">2026-94</guid>
+      <pubDate>Thu, 10 Dec 2026 11:10:10 +0000</pubDate>
+    <content:encoded>2026 is 94% complete.&lt;br&gt;&lt;img src="https://yuskesuzki.github.io/ProgressBar202_clone/images/progress_94.png?v=94" /&gt;</content:encoded></item>
   </channel>
 </rss>
